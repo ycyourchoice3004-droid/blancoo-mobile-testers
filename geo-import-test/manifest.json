@@ -1,0 +1,104 @@
+{
+  "generated": "2026-12-28",
+  "source": "Phase 2 Step 3 import SQL (mirrors scripts/import-geo.mjs, PR #39)",
+  "files": [
+    {
+      "file": "01-01-buildings-01.sql",
+      "table": "geo_buildings",
+      "rows": 3500,
+      "bytes": 1328632,
+      "sha256": "a2c4f1c2ed8fff66ab75e01f04a59137cb97a36d0bb2eaa776ecaa47534451f0"
+    },
+    {
+      "file": "02-01-buildings-02.sql",
+      "table": "geo_buildings",
+      "rows": 4000,
+      "bytes": 1413652,
+      "sha256": "bb5d278d5dfe696eda0d932b48bfc8512a95d7d25796ffe4a9e7edd7faae3b86"
+    },
+    {
+      "file": "03-01-buildings-03.sql",
+      "table": "geo_buildings",
+      "rows": 4000,
+      "bytes": 1395490,
+      "sha256": "a601396af488d7237357311e5778d1b1019df54d5d3726c5b90a12d2f3610ba6"
+    },
+    {
+      "file": "04-01-buildings-04.sql",
+      "table": "geo_buildings",
+      "rows": 4000,
+      "bytes": 1424240,
+      "sha256": "8ee833ff3894aca3dd2df04344adde459d56902150a6969856c70f5f5d299353"
+    },
+    {
+      "file": "05-01-buildings-05.sql",
+      "table": "geo_buildings",
+      "rows": 4000,
+      "bytes": 1407998,
+      "sha256": "96fc370dbdbe77a067236ec120d2ed849e6c0d1377cde86016f6c83285f2ae09"
+    },
+    {
+      "file": "06-01-buildings-06.sql",
+      "table": "geo_buildings",
+      "rows": 3500,
+      "bytes": 1374303,
+      "sha256": "6f5d17969f942b1dcaeac4043219d1ae808875ceb318cba489320abe869934a7"
+    },
+    {
+      "file": "07-01-buildings-07.sql",
+      "table": "geo_buildings",
+      "rows": 378,
+      "bytes": 138588,
+      "sha256": "9dde811255f6aa3c9cdbb28fc564c6ad601c8ca089b5e0eb2d90ef5a75f902db"
+    },
+    {
+      "file": "08-02-roads-01.sql",
+      "table": "geo_streets",
+      "rows": 4000,
+      "bytes": 1454985,
+      "sha256": "77c8e0e85734a552628480b7bef9bfacb0d270bf5c33682f4b181e719564bc56"
+    },
+    {
+      "file": "09-02-roads-02.sql",
+      "table": "geo_streets",
+      "rows": 5000,
+      "bytes": 1494200,
+      "sha256": "b4303a3ec162032f5c34960d937101053bc1d580e08aa675769c67d40afbac86"
+    },
+    {
+      "file": "10-02-roads-03.sql",
+      "table": "geo_streets",
+      "rows": 4500,
+      "bytes": 1359421,
+      "sha256": "fe7fd674161f1548b39ce1a2c599b1ae0983995cf11c8abc69e666c38c9c6054"
+    },
+    {
+      "file": "11-02-roads-04.sql",
+      "table": "geo_streets",
+      "rows": 1488,
+      "bytes": 445952,
+      "sha256": "a8a30d7e96882c22f682c1f6cb55095f9c9887047c586185f655808a182ce486"
+    },
+    {
+      "file": "12-03-pois-01.sql",
+      "table": "geo_pois",
+      "rows": 3632,
+      "bytes": 731486,
+      "sha256": "84f37fa264c8688aa436434d8dd014dd36b7184d723aed8bd850a226c8338ade"
+    },
+    {
+      "file": "13-04-entrances-01.sql",
+      "table": "geo_entrances",
+      "rows": 20,
+      "bytes": 4281,
+      "sha256": "6f1e568dca9ea91445cb19ec1c82991da8c3b706d78c9ffd2e440d79defd8b06"
+    },
+    {
+      "file": "14-05-communes-01.sql",
+      "table": "geo_communes",
+      "rows": 26,
+      "bytes": 4345,
+      "sha256": "68259fc13f8d0d03214d78e788b143f01b52a2bd576dfebbf0b29c6bed0b9a5c"
+    }
+  ]
+}
